@@ -13,32 +13,34 @@ Now building **agentic AI systems** on solid backend foundations. Runnable demos
 |---|---|---|
 | 📝 **[Notes App](https://kaushik912.github.io/mattpococktesting/)** | Notes PWA built end-to-end by a coding agent using Matt Pocock's skills | [mattpococktesting](https://github.com/kaushik912/mattpococktesting) |
 | 🧠 **[System Design Quiz](https://kaushik912.github.io/systems-under-load/)** | System-design interview quiz: how systems behave under load | [systems-under-load](https://github.com/kaushik912/systems-under-load) |
-| ⚡ **[Instant Quiz Generator](https://quiz-generator-1080967060998.us-central1.run.app/)** | Generate MCQs on any topic with an LLM (bring your own OpenRouter key) | [quiz-generator](https://github.com/kaushik912/ai-mcp-lab/tree/master/quiz-generator) |
+| ⚡ **[Instant Quiz Generator](https://quiz-generator-1080967060998.us-central1.run.app/)** | Generate MCQs on any topic with an LLM (bring your own OpenRouter key) | [quiz-generator](https://github.com/kaushik912/ai-mcp-lab/tree/master/java/quiz-generator) |
 | 🌦️ **[Weather MCP Agent](https://weathermcp-1080967060998.us-central1.run.app/)** | Weather agent: OpenAI Agents SDK + MCP tools, bring your own key | [weathermcp-openaisdk](https://github.com/kaushik912/weathermcp-openaisdk) |
 
 > Cloud Run demos scale to zero when idle: the first load can take a few seconds.
 
 ---
 
-### 🤖 AI: [ai-mcp-lab](https://github.com/kaushik912/ai-mcp-lab)
+### ☕ Spring AI (Java): [ai-mcp-lab/java](https://github.com/kaushik912/ai-mcp-lab/tree/master/java)
 
 | Project | Purpose |
 |---|---|
-| [ecommerce-ai-assistant](https://github.com/kaushik912/ai-mcp-lab/tree/master/ecommerce-ai-assistant) | AI storefront concierge: RAG, deterministic `@Tool` calls, MCP carrier service, live agent X-ray |
-| [spring-ai-basics](https://github.com/kaushik912/ai-mcp-lab/tree/master/spring-ai-basics) | One package per Spring AI concept: chat, memory, structured output, RAG, tools, workflow + LLM-as-judge evals |
-| [research-agent](https://github.com/kaushik912/ai-mcp-lab/tree/master/research-agent) | RAG + MCP agent using a news tool (OpenRouter) |
-| [research-agent-news-tool](https://github.com/kaushik912/ai-mcp-lab/tree/master/research-agent-news-tool) | MCP server (SSE) exposing `searchNews` |
-| [a2a-hello-world](https://github.com/kaushik912/ai-mcp-lab/tree/master/a2a-hello-world) | A2A: LLM orchestrator delegating to joke/quote agents |
-| [resilience-llm-failover](https://github.com/kaushik912/ai-mcp-lab/tree/master/resilience-llm-failover) | Gemini → OpenRouter failover via Resilience4j circuit breaker |
-| [quiz-generator](https://github.com/kaushik912/ai-mcp-lab/tree/master/quiz-generator) | BYOK OpenRouter MCQ generator, Playwright e2e |
-| [weathermcp-litellm](https://github.com/kaushik912/ai-mcp-lab/tree/master/weathermcp-litellm) | Provider-agnostic agent (LiteLLM), pluggable MCP tools |
-| [openapi-mcp](https://github.com/kaushik912/ai-mcp-lab/tree/master/openapi-mcp) | MCP server to explore/call endpoints from an OpenAPI spec |
-| [spring-ai-mcp-demo](https://github.com/kaushik912/ai-mcp-lab/tree/master/spring-ai-mcp-demo) | Person/account MCP servers + sample client |
-| [mcp-quote-server](https://github.com/kaushik912/ai-mcp-lab/tree/master/mcp-quote-server) / [mcp-quote-client](https://github.com/kaushik912/ai-mcp-lab/tree/master/mcp-quote-client) | Spring AI MCP server + client (Ollama/Claude/OpenRouter) |
-| [langchain-learning-lab](https://github.com/kaushik912/ai-mcp-lab/tree/master/langchain-learning-lab) | LangChain v1 / LangGraph examples, Streamlit |
-| [langgraph_useful](https://github.com/kaushik912/ai-mcp-lab/tree/master/langgraph_useful) | LangGraph lesson scripts |
+| [ecommerce-ai-assistant](https://github.com/kaushik912/ai-mcp-lab/tree/master/java/ecommerce-ai-assistant) | AI storefront concierge: RAG, deterministic `@Tool` calls, MCP carrier service, live agent X-ray |
+| [spring-ai-basics](https://github.com/kaushik912/ai-mcp-lab/tree/master/java/spring-ai-basics) | One package per Spring AI concept: chat, memory, structured output, RAG, tools, workflow + LLM-as-judge evals |
+| [spring-ai-advanced-rag](https://github.com/kaushik912/ai-mcp-lab/tree/master/java/spring-ai-advanced-rag) | Chunking, reranking, chat memory and streaming, with retrieval evals |
+| [spring-ai-wine-sommelier](https://github.com/kaushik912/ai-mcp-lab/tree/master/java/spring-ai-wine-sommelier) | Spring AI concepts on a wine review dataset, with an MCP server |
+| [spring-ai-mcp-demo](https://github.com/kaushik912/ai-mcp-lab/tree/master/java/spring-ai-mcp-demo) | Person/account MCP servers + sample client |
 
-### ☁️ AI + Cloud
+### 🐍 Python AI: [ai-mcp-lab/python](https://github.com/kaushik912/ai-mcp-lab/tree/master/python)
+
+| Project | Purpose |
+|---|---|
+| [openapi-mcp](https://github.com/kaushik912/ai-mcp-lab/tree/master/python/openapi-mcp) | MCP server that turns an OpenAPI spec into agent tools |
+| [langchain-learning-lab](https://github.com/kaushik912/ai-mcp-lab/tree/master/python/langchain-learning-lab) | Runnable LangChain v1 / LangGraph examples, Streamlit |
+| [adk-workspace](https://github.com/kaushik912/ai-mcp-lab/tree/master/python/adk-workspace) | Google ADK experiments, including multi-agent examples |
+| [weathermcp-litellm](https://github.com/kaushik912/ai-mcp-lab/tree/master/python/weathermcp-litellm) | Provider-agnostic agent (LiteLLM) with pluggable MCP tools |
+| [py-incident-triage-agent](https://github.com/kaushik912/ai-mcp-lab/tree/master/python/py-incident-triage-agent) | Incident triage agent with a hand-written tool loop (early stage, mock tools) |
+
+### ☁️ AI + Cloud (Python)
 
 | Project | Purpose |
 |---|---|
@@ -49,44 +51,32 @@ Now building **agentic AI systems** on solid backend foundations. Runnable demos
 
 | Project | Purpose |
 |---|---|
-| [saga-orchestrator-tracing-demo](https://github.com/kaushik912/spring-learning/tree/master/saga-orchestrator-tracing-demo) | Orchestrated saga over Kafka with compensation, one end-to-end Jaeger trace |
-| [saga-choreography-tracing-demo](https://github.com/kaushik912/spring-learning/tree/master/saga-choreography-tracing-demo) | Choreographed saga across modules, Jaeger |
-| [saga-transfer-demo](https://github.com/kaushik912/spring-learning/tree/master/saga-transfer-demo) | Money transfer: buggy version vs saga fix |
-| [idempotency-key-race-demo](https://github.com/kaushik912/spring-learning/tree/master/idempotency-key-race-demo) | Check-then-act race → double charge, fixed with Redis SETNX + DB unique constraint |
-| [duplicate-delivery-demo](https://github.com/kaushik912/spring-learning/tree/master/duplicate-delivery-demo) | Kafka redelivery → double processing |
-| [consumer-lag-demo](https://github.com/kaushik912/spring-learning/tree/master/consumer-lag-demo) | Kafka lag while consumers look healthy |
-| [payment-volume-streaming-demo](https://github.com/kaushik912/spring-learning/tree/master/payment-volume-streaming-demo) | Kafka Streams rolling 24h payment total |
-| [booking-system](https://github.com/kaushik912/spring-learning/tree/master/booking-system) | Seat booking with conditional-UPDATE concurrency |
+| [ticketing](https://github.com/kaushik912/spring-learning/tree/master/ticketing) | Seat booking with 4 swappable lock strategies, k6 benchmarks, idempotent checkout, outbox to Kafka |
 | [scheduled-email](https://github.com/kaushik912/spring-learning/tree/master/scheduled-email) | Multi-instance email dedup: JDBC, JPA, outbox/SKIP LOCKED, Kafka |
-| [db-io-exhaustion-demo](https://github.com/kaushik912/spring-learning/tree/master/db-io-exhaustion-demo) | DB pool exhaustion from an index-defeating query |
-| [io-exhaustion-demo](https://github.com/kaushik912/spring-learning/tree/master/io-exhaustion-demo) | Thread pool exhaustion from a blocking call |
-| [resource-exhaustion-demo](https://github.com/kaushik912/spring-learning/tree/master/resource-exhaustion-demo) | CPU/memory "healthy but wrong" bugs |
-| [request-latency-tracing-demo](https://github.com/kaushik912/spring-learning/tree/master/request-latency-tracing-demo) | Latency tracing with a local observability stack |
-| [singleton-scope-bug-demo](https://github.com/kaushik912/spring-learning/tree/master/singleton-scope-bug-demo) | Race on a singleton bean's field |
-| [product-catalog-api](https://github.com/kaushik912/spring-learning/tree/master/product-catalog-api) | Product catalog REST API (Bruno/curl) |
+| [saga-orchestrator-tracing-demo](https://github.com/kaushik912/spring-learning/tree/master/saga-orchestrator-tracing-demo) | Orchestrated saga over Kafka with compensation, one end-to-end Jaeger trace |
+| [transfer-lab](https://github.com/kaushik912/spring-learning/tree/master/transfer-lab) | Concurrency-safe money transfer three ways |
+| [payment-volume-streaming-demo](https://github.com/kaushik912/spring-learning/tree/master/payment-volume-streaming-demo) | Kafka Streams rolling 24h payment total |
 
-### 📐 Spec-Driven Development
+### 📐 Spec-Driven Development: [spec-tickets](https://github.com/kaushik912/spec-tickets)
+
+Spec-first, ticket-driven workflow for coding agents: big ask → small resumable tickets, each spec → plan → tasks → TDD.
+
+| Example | Purpose |
+|---|---|
+| [todomvc-ticketsplit](https://github.com/kaushik912/spec-tickets/tree/main/examples/todomvc-ticketsplit) | Full ticket-split loop: Spring Boot + React TodoMVC |
+| [ecommerce-checkout](https://github.com/kaushik912/spec-tickets/tree/main/examples/ecommerce-checkout) | Checkout flow with transaction boundaries, Bruno tests |
+| [ticket-spec-demo](https://github.com/kaushik912/spec-tickets/tree/main/examples/ticket-spec-demo) | Smallest end-to-end run: Python banking library |
+| [custom-spec-repo](https://github.com/kaushik912/spec-tickets/tree/main/examples/custom-spec-repo) | Spring Boot and Flask sandbox with parallel worktree tutorial |
+
+### 🏗️ Infra + Observability: [infra-demos](https://github.com/kaushik912/infra-demos)
 
 | Project | Purpose |
 |---|---|
-| [spec-tickets](https://github.com/kaushik912/spec-tickets) | Spec-first, ticket-driven workflow for coding agents: big ask → small resumable tickets, each spec → plan → tasks → TDD |
-| ↳ [ecommerce-checkout](https://github.com/kaushik912/spec-tickets/tree/main/examples/ecommerce-checkout) | Checkout flow built ticket-by-ticket, Bruno tests |
-| ↳ [todomvc-ticketsplit](https://github.com/kaushik912/spec-tickets/tree/main/examples/todomvc-ticketsplit) | TodoMVC backend + React frontend |
-| ↳ [ticket-spec-demo](https://github.com/kaushik912/spec-tickets/tree/main/examples/ticket-spec-demo) | Banking lib demoing ticket specs |
-| ↳ [custom-spec-repo](https://github.com/kaushik912/spec-tickets/tree/main/examples/custom-spec-repo) | Quote board, TinyURL, todo scaffolds |
-| [mattpococktesting](https://github.com/kaushik912/mattpococktesting) | Matt Pocock's agent skills on a notes PWA (Vite, Playwright). [Live](https://kaushik912.github.io/mattpococktesting/) |
-
-### 🔍 Splunk
-
-| Project | Purpose |
-|---|---|
-| [splunk-rca-lab](https://github.com/kaushik912/infra-demos/tree/master/splunk-rca-lab) | 6 synthetic incident scenarios for root-cause analysis with Splunk SPL |
-
-### 🏗️ Terraform
-
-| Project | Purpose |
-|---|---|
-| [terraform-samples](https://github.com/kaushik912/infra-demos/tree/master/terraform-samples) | AWS / S3 / shared remote state / Debezium samples |
+| [outbox-demo](https://github.com/kaushik912/infra-demos/tree/master/outbox-demo) | Transactional outbox pattern with a Kafka relay |
+| [debezium-cdc-demo](https://github.com/kaushik912/infra-demos/tree/master/debezium-cdc-demo) | Change data capture: Postgres → Debezium → Kafka → Spring Boot |
+| [splunk-springboot-distributed](https://github.com/kaushik912/infra-demos/tree/master/splunk-springboot-distributed) | Distributed tracing across two services in Splunk |
+| [splunk-rca-lab](https://github.com/kaushik912/infra-demos/tree/master/splunk-rca-lab) | Synthetic incidents for root-cause analysis with Splunk SPL |
+| [flyway-demo](https://github.com/kaushik912/infra-demos/tree/master/flyway-demo) | Flyway vs Liquibase, side by side |
 
 ### 🧱 Toolbox
 
@@ -94,4 +84,4 @@ Now building **agentic AI systems** on solid backend foundations. Runnable demos
 
 ### 🔭 Explore
 
-[my-claude-lib](https://github.com/kaushik912/my-claude-lib) · [claude-code-tooling](https://github.com/kaushik912/claude-code-tooling) · [infra-demos](https://github.com/kaushik912/infra-demos)
+[my-claude-lib](https://github.com/kaushik912/my-claude-lib) · [claude-code-tooling](https://github.com/kaushik912/claude-code-tooling)
